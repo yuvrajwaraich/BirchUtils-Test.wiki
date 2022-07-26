@@ -5,3 +5,5 @@ BirchUtils-Test lets us experiment with creating a Git Repository for the BioLeg
 Arbitrary topics
 
 * [A first subpage](https://github.com/yuvrajwaraich/BirchUtils-Test/wiki/A-subpage----to-show-that-we-can-do-it)
+
+[[Download latest version |releases]]
