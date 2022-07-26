@@ -6,4 +6,4 @@ Arbitrary topics
 
 * [A first subpage](https://github.com/yuvrajwaraich/BirchUtils-Test/wiki/A-subpage----to-show-that-we-can-do-it)
 
-[Download latest version](releases)
+[Download latest version](Birch-Utils-Test/releases)
